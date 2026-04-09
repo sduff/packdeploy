@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header>
+      <h1>Cribl Pack Deploy</h1>
+      <div id="connection-status" class="badge">Checking&hellip;</div>
+    </header>
+
+    <div id="detected" class="section hidden">
+      <label>Packs detected on this page</label>
+      <div id="detected-list"></div>
+    </div>
+
+    <div class="section">
+      <label for="pack-url">Pack URL</label>
+      <input type="url" id="pack-url" placeholder="https://example.com/pack.crbl" spellcheck="false">
+    </div>
+
+    <button id="deploy-btn" class="btn btn-primary" disabled>Deploy to Leader</button>
+
+    <div id="result" class="result hidden"></div>
+
+    <footer>
+      <a href="#" id="options-link">Settings</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
